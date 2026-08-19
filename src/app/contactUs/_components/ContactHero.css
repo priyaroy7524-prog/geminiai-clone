@@ -1,0 +1,216 @@
+.contact-hero-section {
+  position: relative;
+  overflow: hidden;
+  background: #2a1608;
+  min-height: 100vh;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  padding-top: 8rem !important;
+  padding-bottom: 1.5rem;
+  box-sizing: border-box;
+}
+
+.contact-hero-background {
+  object-fit: contain;
+  object-position: center 65%;
+  transform: scale(0.98);
+}
+
+.contact-hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to bottom,
+    rgb(0 0 0 / 0.4),
+    rgb(0 0 0 / 0.1),
+    rgb(0 0 0 / 0.5)
+  );
+}
+
+.contact-hero-content {
+  position: relative;
+  z-index: 10;
+  width: 100%;
+}
+
+.contact-hero-grid {
+  width: 100%;
+  margin-top: 3.5rem;
+  display: grid;
+  gap: 3rem;
+}
+
+.contact-hero-spacer {
+  height: 2.5rem;
+}
+
+/* =========================================
+   MOBILE
+   0 - 639px
+========================================= */
+
+@media (max-width: 639px) {
+  .contact-hero-section {
+    width: 100%;
+    min-height: 100svh;
+    padding-left: 1rem;
+    padding-right: 1rem;
+
+    /* Keep navbar space */
+    padding-top: 6.5rem !important;
+
+    padding-bottom: 2rem;
+  }
+
+  .contact-hero-background {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    transform: scale(1);
+  }
+
+  .contact-hero-grid {
+    width: 100%;
+    margin-top: 2.5rem;
+
+    display: grid;
+    grid-template-columns: 1fr;
+
+    gap: 2.5rem;
+  }
+
+  .contact-hero-spacer {
+    height: 1rem;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+   0 - 400px
+========================================= */
+
+@media (max-width: 400px) {
+  .contact-hero-section {
+    padding-left: 0.875rem;
+    padding-right: 0.875rem;
+    padding-top: 6rem !important;
+    padding-bottom: 1.5rem;
+  }
+
+  .contact-hero-background {
+    object-position: center center;
+  }
+
+  .contact-hero-grid {
+    margin-top: 2rem;
+    gap: 2rem;
+  }
+
+  .contact-hero-spacer {
+    height: 0.75rem;
+  }
+}
+
+/* =========================================
+   TABLET
+   640 - 767px
+========================================= */
+
+@media (min-width: 640px) and (max-width: 767px) {
+  .contact-hero-section {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+
+    padding-top: 2rem !important;
+    padding-bottom: 2rem;
+  }
+
+  .contact-hero-background {
+    object-fit: contain;
+    object-position: center 65%;
+    transform: scale(0.98);
+  }
+
+  .contact-hero-grid {
+    margin-top: 3rem;
+
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .contact-hero-spacer {
+    height: 1.5rem;
+  }
+}
+
+/* =========================================
+   TABLET / SMALL DESKTOP
+   768 - 1023px
+========================================= */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .contact-hero-section {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+
+    padding-top: 3rem !important;
+    padding-bottom: 2rem;
+  }
+
+  .contact-hero-background {
+    object-fit: contain;
+    object-position: center 65%;
+    transform: scale(0.98);
+  }
+
+  .contact-hero-grid {
+    margin-top: 3rem;
+
+    grid-template-columns: 1fr 1fr;
+
+    align-items: center;
+
+    gap: 2rem;
+  }
+
+  .contact-hero-spacer {
+    height: 1.5rem;
+  }
+}
+
+/* =========================================
+   DESKTOP
+   1024px+
+   ORIGINAL DESIGN
+========================================= */
+
+@media (min-width: 1024px) {
+  .contact-hero-section {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    padding-top: 8rem !important;
+    padding-bottom: 1.5rem;
+  }
+
+  .contact-hero-background {
+    object-fit: contain;
+    object-position: center 65%;
+    transform: scale(0.98);
+  }
+
+  .contact-hero-grid {
+    margin-top: 3.5rem;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    align-items: center;
+
+    gap: 2.5rem;
+  }
+
+  .contact-hero-spacer {
+    height: 2.5rem;
+  }
+}

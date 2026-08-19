@@ -1,0 +1,288 @@
+.creatine-myths-section {
+  background: #fdf1da;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.creatine-myths-container {
+  width: 100%;
+  max-width: 1500px;
+  margin-left: auto;
+  margin-right: auto;
+  display: grid;
+  align-items: center;
+  gap: 2rem;
+}
+
+.creatine-myths-heading {
+  position: relative;
+  z-index: 20;
+  flex-shrink: 0;
+}
+
+.myths-common {
+  display: block;
+
+  font-size: clamp(2rem, 3vw, 3.5rem);
+
+  text-transform: uppercase;
+
+  line-height: 1;
+}
+
+.myths-title {
+  display: inline-block;
+
+  margin-top: -0.25rem;
+
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+
+  background: #a87847;
+
+  color: #fff;
+
+  font-size: clamp(2rem, 3.5vw, 4rem);
+
+  text-transform: uppercase;
+
+  line-height: 1;
+
+  transform: rotate(-2deg);
+}
+
+/* =========================================
+   CAROUSEL
+========================================= */
+
+.myths-carousel {
+  position: relative;
+
+  min-width: 0;
+
+  overflow: hidden;
+
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+}
+
+/* =========================================
+   FADE EDGES
+========================================= */
+
+.myths-fade {
+  position: absolute;
+
+  top: 0;
+  bottom: 0;
+
+  z-index: 10;
+
+  width: 2.5rem;
+
+  pointer-events: none;
+}
+
+.myths-fade-left {
+  left: 0;
+
+  background: linear-gradient(
+    to right,
+    #fdf1da,
+    rgb(253 241 218 / 0.8),
+    transparent
+  );
+}
+
+.myths-fade-right {
+  right: 0;
+
+  background: linear-gradient(
+    to left,
+    #fdf1da,
+    rgb(253 241 218 / 0.8),
+    transparent
+  );
+}
+
+/* =========================================
+   MARQUEE
+========================================= */
+
+.myth-marquee {
+  display: flex;
+
+  width: max-content;
+
+  gap: 1rem;
+
+  animation: myth-marquee 30s linear infinite;
+
+  will-change: transform;
+}
+
+.myth-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* =========================================
+   MYTH CARD
+========================================= */
+
+.myth-card {
+  width: 250px;
+
+  flex: none;
+
+  border-radius: 3px;
+
+  background: #a87847;
+
+  padding: 1.25rem;
+
+  color: #fdf1da;
+}
+
+.myth-quote {
+  font-size: 1.875rem;
+
+  line-height: 1;
+}
+
+.myth-card-title {
+  margin-top: 0.25rem;
+  margin-bottom: 0;
+
+  font-size: 1.5rem;
+
+  text-transform: uppercase;
+
+  line-height: 0.92;
+}
+
+.myth-card-body {
+  margin-top: 1.5rem;
+  margin-bottom: 0;
+
+  font-size: 19px !important;
+
+  line-height: 1.2;
+}
+
+/* =========================================
+   MARQUEE ANIMATION
+========================================= */
+
+@keyframes myth-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(calc(-50% - 8px));
+  }
+}
+
+/* =========================================
+   SMALL SCREENS
+========================================= */
+
+@media (min-width: 640px) {
+  .creatine-myths-section {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+
+  .myths-title {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+  }
+
+  .myths-fade {
+    width: 4rem;
+  }
+
+  .myth-card {
+    width: 300px;
+
+    padding: 1.5rem;
+  }
+
+  .myth-card-title {
+    font-size: 1.875rem;
+  }
+
+  .myth-card-body {
+    font-size: 0.75rem;
+  }
+}
+
+/* =========================================
+   MEDIUM SCREENS
+========================================= */
+
+@media (min-width: 768px) {
+  .creatine-myths-section {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+  }
+
+  .creatine-myths-container {
+    grid-template-columns: 0.34fr 0.66fr;
+
+    gap: 2.5rem;
+  }
+
+  .myth-marquee {
+    animation-duration: 30s;
+  }
+}
+
+/* =========================================
+   LARGE SCREENS
+========================================= */
+
+@media (min-width: 1024px) {
+  .creatine-myths-container {
+    grid-template-columns: 0.3fr 0.7fr;
+  }
+
+  .myths-fade {
+    width: 6rem;
+  }
+
+  .myth-card {
+    width: 330px;
+  }
+}
+
+/* =========================================
+   MOBILE ANIMATION SPEED
+========================================= */
+
+@media (max-width: 767px) {
+  .myth-marquee {
+    animation-duration: 24s;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .myth-marquee {
+    animation: none;
+  }
+}

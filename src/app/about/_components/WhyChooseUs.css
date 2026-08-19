@@ -1,0 +1,137 @@
+.why-choose-section {
+  background: #fdf1da;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  color: #3a2416;
+}
+
+.why-choose-heading {
+  width: 100%;
+  max-width: 56rem;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+.why-title {
+  margin: 0;
+  color: #502300;
+  font-size: 3rem;
+  font-family: "victory striker sans Demo" sans-serif;
+}
+
+.choose-title-wrapper {
+  display: inline-block;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: -0.5rem;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  padding-top: 0.25rem;
+  padding-bottom: 0.25rem;
+  background: #a87847;
+  transform: rotate(-2deg);
+}
+
+.choose-title {
+  margin: 0;
+  color: #fff;
+  font-size: 3rem;
+  font-family: "victory striker sans Demo" sans-serif;
+}
+
+.why-description {
+  width: 100%;
+  max-width: 48rem;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 2.5rem;
+
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+
+  font-size: 0.875rem;
+  line-height: 2;
+}
+
+.why-description p {
+  margin: 0;
+}
+
+.features-grid {
+  width: 100%;
+  max-width: 64rem;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 3.5rem;
+
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.feature-card {
+  border-radius: 0.75rem;
+  background: #a87847;
+
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+
+  color: #fff;
+  font-size: 1.125rem;
+  font-weight: 700;
+  line-height: 1.375;
+}
+
+.feature-icon {
+  width: 2.25rem;
+  height: 2.25rem;
+  margin-bottom: 1rem;
+}
+
+/* Small screens */
+@media (min-width: 640px) {
+  .why-choose-section {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .why-title,
+  .choose-title {
+    font-size: 3.75rem;
+  }
+
+  .choose-title-wrapper {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .why-description {
+    font-size: 1rem;
+  }
+
+  .feature-card {
+    font-size: 1.25rem;
+  }
+
+  .features-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+/* Medium screens */
+@media (min-width: 768px) {
+  .why-choose-section {
+    padding-top: 7rem;
+  }
+
+  .why-title,
+  .choose-title {
+    font-size: 4.5rem;
+  }
+}

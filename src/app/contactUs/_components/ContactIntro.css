@@ -1,0 +1,144 @@
+.contact-intro {
+  color: #fff;
+}
+
+.contact-intro-title {
+  margin: 0;
+  color: #fff;
+  font-size: 3.75rem;
+  line-height: 0.9;
+  letter-spacing: 0.025em;
+}
+
+.contact-intro-text {
+  max-width: 24rem;
+  margin-top: 1.5rem;
+  margin-bottom: 0;
+  color: rgb(255 255 255 / 0.85);
+  font-size: 0.875rem;
+  line-height: 1.625;
+}
+
+.contact-intro-email {
+  margin-top: 1rem;
+}
+
+.contact-email {
+  color: #fff;
+  font-weight: 700;
+}
+
+/* =========================================
+   MOBILE
+   0 - 639px
+========================================= */
+
+@media (max-width: 639px) {
+  .contact-intro {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .contact-intro-title {
+    width: 100%;
+    font-size: clamp(2.5rem, 12vw, 3.75rem);
+    line-height: 0.9;
+    letter-spacing: 0.02em;
+  }
+
+  .contact-intro-text {
+    width: 100%;
+    max-width: 100%;
+    margin-top: 1.25rem;
+    font-size: 0.8rem;
+    line-height: 1.6;
+  }
+
+  .contact-intro-email {
+    margin-top: 0.9rem;
+    font-size: 0.85rem;
+  }
+
+  .contact-email {
+    overflow-wrap: anywhere;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+   0 - 400px
+========================================= */
+
+@media (max-width: 400px) {
+  .contact-intro-title {
+    font-size: 11vw;
+    line-height: 0.9;
+  }
+
+  .contact-intro-text {
+    margin-top: 1rem;
+    font-size: 0.78rem;
+    line-height: 1.55;
+  }
+
+  .contact-intro-email {
+    margin-top: 0.8rem;
+  }
+}
+
+/* =========================================
+   TABLET
+   640 - 767px
+========================================= */
+
+@media (min-width: 640px) and (max-width: 767px) {
+  .contact-intro {
+    width: 100%;
+  }
+
+  .contact-intro-title {
+    font-size: 4.5rem;
+    line-height: 0.9;
+  }
+
+  .contact-intro-text {
+    max-width: 24rem;
+    margin-top: 1.5rem;
+    font-size: 0.875rem;
+    line-height: 1.625;
+  }
+}
+
+/* =========================================
+   TABLET / SMALL DESKTOP
+   768 - 1023px
+========================================= */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .contact-intro {
+    width: 100%;
+  }
+
+  .contact-intro-title {
+    font-size: clamp(4rem, 7vw, 5.5rem);
+    line-height: 0.9;
+  }
+
+  .contact-intro-text {
+    max-width: 24rem;
+    margin-top: 1.5rem;
+    font-size: 0.875rem;
+    line-height: 1.625;
+  }
+}
+
+/* =========================================
+   LARGE DESKTOP
+   ORIGINAL DESIGN — UNCHANGED
+========================================= */
+
+@media (min-width: 1024px) {
+  .contact-intro-title {
+    font-size: 6rem;
+  }
+}

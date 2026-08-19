@@ -1,0 +1,122 @@
+.contact-form-wrapper {
+  border-radius: 1.5rem;
+  background: rgb(92 58 34 / 1);
+  padding: 1.5rem;
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  transform: scale(1.05);
+  transform: translateX(60px);
+}
+
+.contact-form-title {
+  margin: 0;
+  text-align: center;
+  color: #fff;
+  font-size: 1.5rem;
+  line-height: 1.375;
+  letter-spacing: 0.025em;
+}
+
+.contact-mobile-break {
+  display: block;
+}
+
+.contact-form {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact-form-row {
+  display: grid;
+  gap: 1rem;
+}
+
+.contact-form-field {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid rgb(255 255 255 / 0.1);
+  border-radius: 0.5rem;
+  background: rgb(0 0 0 / 0.3);
+  padding-left: 1rem;
+  padding-right: 1rem;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  color: #fff;
+  font-size: 0.875rem;
+  outline: none;
+  transition: all 150ms ease;
+}
+
+.contact-form-field::placeholder {
+  color: rgb(255 255 255 / 0.5);
+}
+
+.contact-form-field:focus {
+  border-color: rgb(255 255 255 / 0.4);
+}
+
+.contact-form-textarea {
+  resize: none;
+}
+
+.contact-submit-wrapper {
+  display: flex;
+  justify-content: center;
+  padding-top: 0.5rem;
+}
+
+.contact-submit-button {
+  border: none;
+  border-radius: 9999px;
+  background: #bd966e;
+  padding-left: 2.5rem;
+  padding-right: 2.5rem;
+  padding-top: 0.875rem;
+  padding-bottom: 0.875rem;
+  color: #2a1608;
+  font-size: 0.875rem;
+  letter-spacing: 0.025em;
+  cursor: pointer;
+  transition: opacity 150ms ease;
+}
+
+.contact-submit-button:hover {
+  opacity: 0.9;
+}
+
+.contact-submit-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   SMALL SCREENS
+========================================= */
+
+@media (min-width: 640px) {
+  .contact-form-wrapper {
+    padding: 2.5rem;
+  }
+
+  .contact-form-title {
+    font-size: 1.875rem;
+  }
+
+  .contact-mobile-break {
+    display: none;
+  }
+
+  .contact-form-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/*============ large screens=============== */
+
+@media (min-width: 1024px) {
+  .contact-form-wrapper {
+    transform: translate(-60px, 60px) scale(1.05);
+  }
+}

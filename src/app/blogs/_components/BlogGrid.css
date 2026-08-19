@@ -1,0 +1,36 @@
+.blog-grid-section {
+  padding-left: 1.5rem;
+  padding-bottom: 4rem;
+  padding-right: 1.5rem;
+}
+
+.blog-no-results {
+  margin: 0;
+  color: rgb(80 35 0 / 0.8);
+  font-size: 0.875rem;
+}
+
+.blog-grid {
+  display: grid;
+  column-gap: 1.5rem;
+  row-gap: 3rem;
+}
+
+/* Small screens */
+@media (min-width: 640px) {
+  .blog-grid-section {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+  .blog-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Large screens */
+@media (min-width: 1024px) {
+  .blog-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

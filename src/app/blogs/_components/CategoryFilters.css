@@ -1,0 +1,75 @@
+.category-filters {
+  display: flex;
+
+  flex-wrap: wrap;
+
+  align-items: center;
+
+  gap: 14px;
+}
+
+.category-filter-button {
+  border-radius: 0.375rem;
+
+  border-width: 1px;
+
+  border-style: solid;
+
+  padding: 14px 28px;
+
+  font-size: 20px !important;
+
+  letter-spacing: 0.025em;
+
+  line-height: 1.2;
+
+  font-family: "Tungsten", sans-serif;
+
+  font-weight: 600;
+
+  transition: all 150ms ease;
+
+  cursor: pointer;
+}
+
+.category-filter-active {
+  border-color: #502300;
+
+  background: #502300;
+
+  color: #fff;
+}
+
+.category-filter-inactive {
+  border-color: rgb(80 35 0 / 0.25);
+
+  background: transparent;
+
+  color: #502300;
+}
+
+.category-filter-inactive:hover {
+  border-color: #502300;
+}
+
+@media (max-width: 1024px) {
+  .category-filter-button {
+    padding: 12px 24px;
+
+    font-size: 18px !important;
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 640px) {
+  .category-filters {
+    gap: 10px;
+  }
+
+  .category-filter-button {
+    padding: 10px 18px;
+
+    font-size: 16px !important;
+  }
+}
