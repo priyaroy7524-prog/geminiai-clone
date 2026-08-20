@@ -5,19 +5,32 @@
   color: #fdf1da;
 }
 
+/* =========================================
+   TITLE
+========================================= */
+
 .strength-statement-title {
   width: 100%;
   max-width: 64rem;
   margin: 0 auto;
+
   font-size: clamp(1.7rem, 5.8vw, 6.5rem);
-  line-height: 0.88;
+
+  /* HALKA GAP BETWEEN LINES */
+  line-height: 0.95;
+
   text-transform: uppercase;
 }
+
 .strength-statement-title span {
   display: inline-block;
   color: #a87847;
   transition: color 0.3s ease;
 }
+
+/* =========================================
+   TITLE HOVER
+========================================= */
 
 .strength-statement-title:has(span:nth-of-type(1):hover) span:nth-of-type(1) {
   color: #fdf1da;
@@ -38,35 +51,36 @@
   color: #fdf1da;
 }
 
+/* =========================================
+   DESCRIPTION
+========================================= */
+
+/* =========================================
+   DESCRIPTION
+========================================= */
+
 .strength-description-wrapper {
   width: 100%;
   max-width: 50rem;
+
   margin: 1.75rem auto 0;
+
   min-height: 50px;
+
   overflow: hidden;
+  position: relative;
 }
 
 .strength-statement-description {
   width: 100%;
   margin: 0;
+
   font-size: 19px !important;
+
   color: #fdf1da;
-  opacity: 0;
-  transform: translateY(100%);
-  transition:
-    opacity 0.7s ease,
-    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
-}
 
-.strength-description-wrapper:hover .strength-statement-description {
-  opacity: 0.85;
-  transform: translateY(0);
+  will-change: transform, opacity;
 }
-
-/* =========================================
-   RESPONSIVE FIX
-   Desktop design untouched
-========================================= */
 
 /* =========================================
    MOBILE
@@ -76,16 +90,22 @@
   .strength-statement {
     width: 100%;
     box-sizing: border-box;
+
     padding: 55px 16px;
+
     overflow: hidden;
   }
 
   .strength-statement-title {
     width: 100%;
     max-width: 100%;
+
     margin: 0 auto;
+
     font-size: clamp(2rem, 10vw, 3.5rem);
-    line-height: 0.9;
+
+    line-height: 0.94;
+
     letter-spacing: -0.02em;
   }
 
@@ -96,15 +116,23 @@
   .strength-description-wrapper {
     width: 100%;
     max-width: 100%;
+
     margin: 28px auto 0;
+
     min-height: 70px;
+
     padding: 0 4px;
+
     box-sizing: border-box;
+
+    overflow: hidden;
   }
 
   .strength-statement-description {
     width: 100%;
+
     font-size: 15px !important;
+
     line-height: 1.45;
   }
 }
@@ -120,16 +148,19 @@
 
   .strength-statement-title {
     font-size: 9.5vw;
-    line-height: 0.9;
+
+    line-height: 0.94;
   }
 
   .strength-description-wrapper {
     margin-top: 24px;
+
     padding: 0 2px;
   }
 
   .strength-statement-description {
     font-size: 14px !important;
+
     line-height: 1.5;
   }
 }
@@ -142,24 +173,42 @@
   .strength-statement {
     width: 100%;
     box-sizing: border-box;
+
     padding: 60px 28px;
+
     overflow: hidden;
   }
 
   .strength-statement-title {
     width: 100%;
     max-width: 100%;
+
     font-size: clamp(2.8rem, 8vw, 4.5rem);
-    line-height: 0.88;
+
+    line-height: 0.94;
   }
 
   .strength-description-wrapper {
     max-width: 600px;
+
     margin-top: 30px;
+
+    overflow: hidden;
   }
 
   .strength-statement-description {
     font-size: 16px !important;
+
     line-height: 1.45;
+  }
+}
+
+/* =========================================
+   DESKTOP
+========================================= */
+
+@media (min-width: 768px) {
+  .strength-statement-title {
+    line-height: 0.95;
   }
 }

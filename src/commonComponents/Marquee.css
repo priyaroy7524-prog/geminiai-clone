@@ -1,8 +1,8 @@
 .marquee {
   overflow: hidden;
   background: #fdf1da;
-  padding-top: 1.5rem;
-  padding-bottom: 1.5rem;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
 }
 
 .marquee-track {
@@ -19,7 +19,6 @@
 .marquee-item {
   margin-left: 1rem;
   margin-right: 1rem;
-
   font-size: 2.25rem;
   line-height: 1;
   letter-spacing: 0.025em;

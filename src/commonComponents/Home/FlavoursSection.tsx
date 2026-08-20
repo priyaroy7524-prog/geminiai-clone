@@ -30,7 +30,7 @@ const FLAVOURS: Flavour[] = [
   },
   {
     title: "green-apple",
-    link: "/carddetail/strawberry",
+    link: "/carddetail/green-apple",
     image: "/images/image 403.jpg",
   },
 ];
@@ -38,6 +38,34 @@ const FLAVOURS: Flavour[] = [
 export default function FlavoursSection() {
   const sliderRef = useRef<HTMLDivElement>(null);
   const [currentIndex, setCurrentIndex] = useState(0);
+
+  const scrollSlider = (direction: "left" | "right") => {
+    const slider = sliderRef.current;
+
+    if (!slider) return;
+
+    const slide = slider.querySelector(".flavour-slide") as HTMLElement | null;
+
+    if (!slide) return;
+
+    const slideWidth = slide.offsetWidth + 20;
+
+    if (direction === "right") {
+      slider.scrollBy({
+        left: slideWidth,
+        behavior: "smooth",
+      });
+
+      setCurrentIndex((prev) => Math.min(prev + 1, FLAVOURS.length - 1));
+    } else {
+      slider.scrollBy({
+        left: -slideWidth,
+        behavior: "smooth",
+      });
+
+      setCurrentIndex((prev) => Math.max(prev - 1, 0));
+    }
+  };
 
   return (
     <section className="flavours-section">
@@ -69,30 +97,60 @@ export default function FlavoursSection() {
         {/* RIGHT — SLIDER */}
 
         <div className="flavours-slider">
-          <div className="flavours-scroll">
-            {FLAVOURS.map((flavour) => (
-  <div className="flavour-slide" key={flavour.title}>
-    <Link
-      href={flavour.link}
-      className={`flavour-image-wrapper ${
-        flavour.title === "Blueberry" ? "blueberry-image" : ""
-      }`}
-    >
-      <Image
-        src={flavour.image}
-        alt={`${flavour.title} creatine`}
-        fill
-        sizes="(max-width: 768px) 100vw, 65vw"
-        className="flavour-image"
-      />
-    </Link>
-  </div>
-))}
+          <div className="flavours-scroll" ref={sliderRef}>
+            {FLAVOURS.map((flavour) => {
+              const isStrawberry = flavour.title === "Strawberry";
+
+              return (
+                <div
+                  className={`flavour-slide ${
+                    isStrawberry ? "strawberry-slide" : ""
+                  }`}
+                  key={flavour.title}
+                >
+                  <Link
+                    href={flavour.link}
+                    className={`flavour-image-wrapper ${
+                      isStrawberry ? "strawberry-wrapper" : ""
+                    }`}
+                  >
+                    <Image
+                      src={flavour.image}
+                      alt={`${flavour.title} creatine`}
+                      fill
+                      sizes="(max-width: 768px) 100vw, 65vw"
+                      className={`flavour-image ${
+                        isStrawberry ? "strawberry-image" : ""
+                      }`}
+                    />
+                  </Link>
+                </div>
+              );
+            })}
+          </div>
+
+          {/* SLIDER ARROWS */}
+
+          <div className="flavour-slider-arrows">
+            <button
+              type="button"
+              className="flavour-arrow"
+              onClick={() => scrollSlider("left")}
+              disabled={currentIndex === 0}
+            >
+              ←
+            </button>
+
+            <button
+              type="button"
+              className="flavour-arrow"
+              onClick={() => scrollSlider("right")}
+              disabled={currentIndex === FLAVOURS.length - 1}
+            >
+              →
+            </button>
           </div>
         </div>
-
-
-        
       </div>
     </section>
   );

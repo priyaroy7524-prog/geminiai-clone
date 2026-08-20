@@ -1406,132 +1406,95 @@
     margin-left: 15px;
   }
 }
-/* ===============GREEN-APPLE-SCROLL-CSS============================== */
-/* =========================================
-   GREEN APPLE SECTION
-========================================= */
+
+/* =========================================================
+   GREEN APPLE / YOU MAY ALSO LIKE
+   ONLY THIS SECTION
+========================================================= */
 
 .green-apple {
-  background: #fdf1da;
-
-  padding: 30px 40px 80px;
-
   width: 100%;
+  padding: 70px 40px 90px;
 
   display: grid;
-
-  grid-template-columns: 0.85fr 1.15fr;
-
+  grid-template-columns: 0.8fr 1.2fr;
   align-items: center;
+  gap: 45px;
 
-  gap: 32px;
-
+  background: #fdf1da;
   box-sizing: border-box;
-
   overflow: hidden;
 }
 
-/* =========================================
-   LEFT HEADING
-========================================= */
-
 .green-apple-h2 {
-  position: relative;
-
-  z-index: 10;
-
   width: 100%;
-
   display: flex;
-
+  align-items: center;
   justify-content: center;
 
-  align-items: center;
-
-  box-sizing: border-box;
+  position: relative;
+  z-index: 5;
 }
 
 .green-apple-h2 h2 {
   margin: 0;
 
-  font-family: "Victory Striker Sans", sans-serif;
-
-  font-size: clamp(2.5rem, 5vw, 75px);
-
-  line-height: 0.9;
-
   color: #3b2d21;
 
-  text-transform: uppercase;
-
+  font-family: var(--font-victory), "Victory Striker Sans", sans-serif;
+  font-size: clamp(55px, 5.5vw, 90px);
   font-weight: 400;
+  line-height: 0.82;
+  letter-spacing: 1px;
 
-  letter-spacing: 2px;
+  text-transform: uppercase;
 }
 
 .like-span {
   display: block;
-
   width: fit-content;
 
-  margin-top: 10px;
-
-  padding: 12px 20px;
+  margin-top: 15px;
+  padding: 14px 22px 12px;
 
   background: #a87847;
-
-  font-family: "Victory Striker Sans", sans-serif;
-
-  font-size: clamp(2.5rem, 4.8vw, 76px);
-
-  line-height: 0.9;
-
   color: #fff;
 
+  font-family: var(--font-victory), "Victory Striker Sans", sans-serif;
+  font-size: clamp(55px, 5.1vw, 82px);
+  font-weight: 400;
+  line-height: 0.85;
+
   white-space: nowrap;
+
+  transform: rotate(-2deg);
 }
 
-/* =========================================
-   RIGHT
-========================================= */
-
 .green-right {
-  position: relative;
-
   width: 100%;
-
   min-width: 0;
 
+  position: relative;
   overflow: hidden;
 }
 
-/* =========================================
-   SCROLL
-========================================= */
-
 .green-apple-scroll {
-  display: flex;
-
   width: 100%;
 
-  min-width: 0;
+  display: flex;
+  gap: 25px;
 
-  gap: 20px;
-
-  padding: 15px 8px 20px;
+  padding: 20px 15px 30px;
 
   box-sizing: border-box;
 
   overflow-x: auto;
-
   overflow-y: hidden;
 
   scroll-snap-type: x mandatory;
-
   scroll-behavior: smooth;
 
   scrollbar-width: none;
-
   -ms-overflow-style: none;
 
   touch-action: pan-x;
@@ -1541,116 +1504,288 @@
   display: none;
 }
 
-/* =========================================
-   SLIDE
-========================================= */
-
 .green-slide {
   position: relative;
-
   flex: 0 0 100%;
-
-  width: 100%;
-
+  width: 320px;
   min-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 
   scroll-snap-align: start;
+  scroll-snap-stop: always;
 
   box-sizing: border-box;
 
   transform: rotate(-3deg);
-
-  display: flex;
-
-  align-items: center;
-
-  justify-content: center;
 }
-
-/* =========================================
-   LINK
-========================================= */
 
 .green-card-link {
   display: block;
 
   width: 100%;
+  height: 100%;
 
   text-decoration: none;
 }
 
 .green-card {
   position: relative;
-
-  width: 100%;
-
+  width: 70%;
   height: 420px;
-
   overflow: hidden;
-
-  box-sizing: border-box;
+  border-radius: 30px;
 }
 
-/* =========================================
-   IMAGE
-========================================= */
-
 .green-card-image {
-  object-fit: contain;
-
-  object-position: center;
-
   width: 100%;
   height: 100%;
-
-  transition: transform 0.5s ease;
+  object-fit: cover;
+  border-radius: 30px;
 }
 
 .green-card:hover .green-card-image {
-  transform: scale(1.03);
+  transform: scale(1.04);
 }
 
 /* =========================================
-   TABLET
+   GREEN APPLE SLIDER ARROWS
 ========================================= */
 
-@media (max-width: 1024px) {
-  .green-apple {
-    grid-template-columns: 0.85fr 1.15fr;
+.green-slider-arrows {
+  width: 100% !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  margin-top: 10px !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
 
-    gap: 32px;
+.green-slider-arrow {
+  width: 50px !important;
+  height: 50px !important;
+  min-width: 50px !important;
+  min-height: 50px !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+
+  padding: 0 !important;
+  margin: 0 !important;
+
+  border: none !important;
+  background: #502300 !important;
+  color: #fdf1da !important;
+
+  font-size: 28px !important;
+  line-height: 1 !important;
+
+  cursor: pointer !important;
+
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease !important;
+}
+
+.green-slider-arrow:hover:not(:disabled) {
+  background: #502300 !important;
+  color: #fdf1da !important;
+  transform: translateY(-2px) !important;
+}
+
+.green-slider-arrow:active:not(:disabled) {
+  background: #502300 !important;
+  color: #fdf1da !important;
+  transform: scale(0.95) !important;
+}
+
+.green-slider-arrow:disabled {
+  background: #502300 !important;
+  color: #fdf1da !important;
+  opacity: 0.35 !important;
+  cursor: not-allowed !important;
+}
+
+/* =========================================================
+   LARGE LAPTOP
+========================================================= */
+
+@media (max-width: 1200px) {
+  .green-apple {
+    grid-template-columns: 0.75fr 1.25fr;
+    gap: 30px;
+
+    padding: 60px 30px 80px;
+  }
+
+  .green-apple-h2 h2 {
+    font-size: clamp(48px, 5.8vw, 75px);
+  }
+
+  .like-span {
+    font-size: clamp(48px, 5.2vw, 72px);
+    padding: 12px 18px 10px;
+  }
+
+  .green-card {
+    height: 420px;
   }
 }
 
-/* =========================================
-   MOBILE
-========================================= */
+/* =========================================================
+   TABLET
+========================================================= */
 
-@media (max-width: 767px) {
+@media (max-width: 900px) {
   .green-apple {
-    grid-template-columns: 1fr;
+    grid-template-columns: 0.8fr 1.2fr;
 
-    gap: 24px;
+    gap: 25px;
 
-    padding: 32px 20px 60px;
+    padding: 55px 25px 70px;
   }
 
   .green-apple-h2 {
     justify-content: flex-start;
   }
 
-  .green-right {
-    width: 100%;
+  .green-apple-h2 h2 {
+    font-size: clamp(42px, 6.5vw, 65px);
   }
 
-  .green-slide {
-    flex: 0 0 100%;
-
-    min-width: 100%;
+  .like-span {
+    font-size: clamp(42px, 6vw, 62px);
+    padding: 11px 16px 9px;
   }
 
   .green-apple-scroll {
+    gap: 18px;
+    padding: 15px 10px 25px;
+  }
+
+  .green-card {
+    height: 360px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 767px) {
+  .green-apple {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 25px;
+
+    padding: 45px 18px 65px;
+
+    box-sizing: border-box;
+  }
+
+  /* HEADING */
+
+  .green-apple-h2 {
+    width: 100%;
+
+    justify-content: flex-start;
+    align-items: flex-start;
+  }
+
+  .green-apple-h2 h2 {
+    font-size: clamp(42px, 12vw, 65px);
+
+    line-height: 0.85;
+    letter-spacing: 0;
+  }
+
+  .like-span {
+    margin-top: 10px;
+
+    padding: 9px 14px 8px;
+
+    font-size: clamp(42px, 11.5vw, 62px);
+
+    line-height: 0.85;
+  }
+
+  /* RIGHT SLIDER */
+
+  .green-right {
+    width: 100%;
+    overflow: hidden;
+  }
+
+  .green-apple-scroll {
+    width: 100%;
+
+    gap: 18px;
+
+    padding: 12px 8px 25px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+
+    scroll-snap-type: x mandatory;
+  }
+
+  /* SLIDE */
+
+  .green-slide {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 100%;
+
+    transform: rotate(-3deg);
+
+    scroll-snap-align: start;
+  }
+
+  /* CARD */
+
+  .green-card {
+    width: 100%;
+    height: 340px;
+  }
+
+  .green-card-image {
+    object-fit: contain;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 400px) {
+  .green-apple {
+    padding: 40px 12px 55px;
     gap: 20px;
+  }
+
+  .green-apple-h2 h2 {
+    font-size: 40px;
+  }
+
+  .like-span {
+    font-size: 40px;
+    padding: 8px 12px 7px;
+  }
+
+  .green-apple-scroll {
+    padding: 10px 5px 20px;
+    gap: 15px;
+  }
+
+  .green-card {
+    height: 300px;
   }
 }
 /* ============ORDER RATING SECTION CSS==================== */

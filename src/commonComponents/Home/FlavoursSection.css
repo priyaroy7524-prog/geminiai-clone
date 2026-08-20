@@ -76,55 +76,139 @@
   flex: 0 0 100%;
   width: 100%;
   height: 450px;
+
   display: flex;
   align-items: center;
   justify-content: center;
+
   overflow: hidden;
   transform: rotate(-3deg);
 }
 
 .flavour-image-wrapper {
   position: relative;
+
   width: 100%;
   height: 100%;
+
   display: block;
+
+  border-radius: 30px;
+  overflow: hidden;
+
+  isolation: isolate;
 }
 
 .flavour-image {
   width: 100%;
   height: 100%;
+
   object-fit: contain;
   object-position: center;
+
+  border-radius: 30px;
 }
 
-.flavour-controls {
-  position: absolute;
-  right: 16px;
-  bottom: 16px;
-  display: flex;
-  gap: 8px;
+.strawberry-slide {
+  overflow: visible;
+  border-radius: 0;
 }
 
-.flavour-button {
-  width: 36px;
-  height: 36px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: none;
-  background: #502300;
-  color: #fdf1da;
-  font-size: 20px;
-  cursor: pointer;
-  transition: all 0.2s ease;
+.strawberry-wrapper {
+  position: relative;
+
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  border-radius: 40px !important;
+  overflow: hidden !important;
+
+  clip-path: inset(0 round 40px);
+
+  transform: translateZ(0);
 }
 
-.flavour-button:hover {
-  background: #a87847;
+.strawberry-wrapper .strawberry-image {
+  position: absolute !important;
+
+  top: 0 !important;
+  left: 5% !important;
+
+  width: 90% !important;
+  height: 100% !important;
+
+  display: block !important;
+
+  object-fit: cover !important;
+  object-position: center !important;
+
+  border-radius: 40px !important;
+
+  clip-path: inset(0 round 40px);
+
+  transform: translateZ(0);
 }
 
-.flavour-button:active {
-  transform: scale(0.95);
+/* =========================================
+   SLIDER ARROWS
+   Same design as old flavour-button
+========================================= */
+/* =========================================
+   SLIDER ARROWS
+========================================= */
+
+.flavour-slider-arrows {
+  width: 100% !important;
+  display: flex !important;
+  align-items: flex-end !important;
+  justify-content: flex-end !important;
+  gap: 10px !important;
+  margin-top: 10px !important;
+  padding: 0 150px 0 0 !important;
+  box-sizing: border-box !important;
+}
+
+.flavour-arrow {
+  width: 50px !important;
+  height: 50px !important;
+  min-width: 50px !important;
+  min-height: 50px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: none !important;
+  background: #502300 !important;
+  color: #fdf1da !important;
+  font-size: 28px !important;
+  line-height: 1 !important;
+  cursor: pointer !important;
+  transition:
+    transform 0.2s ease,
+    opacity 0.2s ease !important;
+}
+.flavour-arrow:hover:not(:disabled) {
+  background: #502300 !important;
+  color: #fdf1da !important;
+  transform: translateY(-2px) !important;
+}
+
+/* Click - COLOR SAME */
+.flavour-arrow:active:not(:disabled) {
+  background: #502300 !important;
+  color: #fdf1da !important;
+  transform: scale(0.95) !important;
+}
+
+/* Disabled */
+.flavour-arrow:disabled {
+  background: #502300 !important;
+  color: #fdf1da !important;
+  opacity: 0.35 !important;
+  cursor: not-allowed !important;
 }
 
 /* =====================================================
@@ -157,15 +241,82 @@
     height: 400px;
   }
 
-  .flavour-controls {
-    right: 20px;
-    bottom: 20px;
+  .flavour-slider-arrows {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 8px;
+    margin-top: 8px;
+
+    /* Tablet */
+    padding: 0 50px 0 0;
+
+    box-sizing: border-box;
   }
 
-  .flavour-button {
+  .flavour-arrow {
     width: 44px;
     height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    margin: 0;
+
+    border: none;
+    outline: none;
+
+    background: #502300;
+    color: #fdf1da;
+
     font-size: 24px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition: transform 0.2s ease !important;
+  }
+
+  /* COLOR SAME */
+  .flavour-arrow:hover:not(:disabled) {
+    background: #502300;
+    color: #fdf1da;
+    transform: translateY(-2px);
+  }
+
+  .flavour-arrow:active:not(:disabled) {
+    background: #502300;
+    color: #fdf1da;
+    transform: scale(0.95);
+  }
+
+  .flavour-arrow:disabled {
+    background: #502300;
+    color: #fdf1da;
+    opacity: 0.35;
+    cursor: not-allowed;
+  }
+
+  /* Strawberry */
+  .strawberry-slide {
+    border-radius: 30px !important;
+    overflow: hidden !important;
+  }
+
+  .strawberry-slide .flavour-image-wrapper {
+    border-radius: 30px !important;
+    overflow: hidden !important;
+  }
+
+  .strawberry-slide .flavour-image {
+    border-radius: 30px !important;
+    clip-path: inset(0 round 30px) !important;
   }
 }
 
@@ -178,6 +329,7 @@
   .flavours-section {
     width: 100%;
     box-sizing: border-box;
+
     padding: 28px 12px;
     overflow: hidden;
   }
@@ -185,9 +337,12 @@
   .flavours-container {
     width: 100%;
     max-width: 100%;
+
     margin: 0;
+
     grid-template-columns: 1fr;
     gap: 18px;
+
     transform: none;
   }
 
@@ -220,6 +375,7 @@
   .flavours-scroll {
     width: 100%;
     max-width: 100%;
+
     gap: 12px;
     padding: 12px 4px 18px;
   }
@@ -233,24 +389,106 @@
   .flavour-image-wrapper {
     width: 100%;
     height: 100%;
+
+    border-radius: 30px;
+    overflow: hidden;
   }
 
   .flavour-image {
     width: 100%;
     height: 100%;
+
     object-fit: contain;
     object-position: center;
+
+    border-radius: 30px;
   }
 
-  .flavour-controls {
-    right: 10px;
-    bottom: 10px;
+  /* =========================================
+     SLIDER ARROWS - MOBILE
+  ========================================= */
+
+  .flavour-slider-arrows {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 8px;
+
+    margin-top: 4px;
+
+    /* Mobile */
+    padding: 0 30px 0 0;
+
+    box-sizing: border-box;
   }
 
-  .flavour-button {
+  .flavour-arrow {
     width: 36px;
     height: 36px;
+    min-width: 36px;
+    min-height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    margin: 0;
+
+    border: none;
+    outline: none;
+
+    background: #502300;
+    color: #fdf1da;
+
     font-size: 20px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition: transform 0.2s ease !important;
+  }
+
+  /* COLOR SAME */
+  .flavour-arrow:hover:not(:disabled) {
+    background: #502300;
+    color: #fdf1da;
+    transform: translateY(-2px);
+  }
+
+  .flavour-arrow:active:not(:disabled) {
+    background: #502300;
+    color: #fdf1da;
+    transform: scale(0.95);
+  }
+
+  .flavour-arrow:disabled {
+    background: #502300;
+    color: #fdf1da;
+    opacity: 0.35;
+    cursor: not-allowed;
+  }
+
+  /* =========================================
+     STRAWBERRY MOBILE
+  ========================================= */
+
+  .strawberry-slide {
+    border-radius: 30px !important;
+    overflow: hidden !important;
+  }
+
+  .strawberry-slide .flavour-image-wrapper {
+    border-radius: 30px !important;
+    overflow: hidden !important;
+  }
+
+  .strawberry-slide .flavour-image {
+    border-radius: 30px !important;
+    clip-path: inset(0 round 30px) !important;
   }
 }
 
@@ -284,12 +522,71 @@
   .flavour-slide {
     height: 300px;
   }
+
+  /* =========================================
+     SLIDER ARROWS - SMALL MOBILE
+  ========================================= */
+
+  .flavour-slider-arrows {
+    width: 100%;
+
+    gap: 6px;
+    margin-top: 4px;
+
+    /* Small mobile */
+    padding: 0 15px 0 0;
+
+    box-sizing: border-box;
+  }
+
+  .flavour-arrow {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    min-height: 34px;
+
+    font-size: 18px;
+  }
+
+  /* COLOR SAME */
+  .flavour-arrow:hover:not(:disabled) {
+    background: #502300;
+    color: #fdf1da;
+  }
+
+  .flavour-arrow:active:not(:disabled) {
+    background: #502300;
+    color: #fdf1da;
+    transform: scale(0.95);
+  }
+
+  .flavour-arrow:disabled {
+    background: #502300;
+    color: #fdf1da;
+    opacity: 0.35;
+    cursor: not-allowed;
+  }
+
+  /* Strawberry small mobile */
+  .strawberry-slide {
+    border-radius: 30px !important;
+    overflow: hidden !important;
+  }
+
+  .strawberry-slide .flavour-image-wrapper {
+    border-radius: 30px !important;
+    overflow: hidden !important;
+  }
+
+  .strawberry-slide .flavour-image {
+    border-radius: 30px !important;
+    clip-path: inset(0 round 30px) !important;
+  }
 }
 
 /* =====================================================
    DESKTOP
    768px+
-   ORIGINAL DESKTOP DESIGN
 ===================================================== */
 
 @media (min-width: 768px) {
@@ -303,12 +600,94 @@
     gap: 32px;
     transform: translateX(-80px);
   }
+
+  /* =========================================
+     SLIDER ARROWS - DESKTOP
+  ========================================= */
+
+  .flavour-slider-arrows {
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+
+    gap: 10px;
+    margin-top: 8px;
+
+    /* DESKTOP - 150px RIGHT SPACE */
+    padding: 0 150px 0 0;
+
+    box-sizing: border-box;
+  }
+
+  .flavour-arrow {
+    width: 50px;
+    height: 50px;
+    min-width: 50px;
+    min-height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    margin: 0;
+
+    border: none;
+    outline: none;
+
+    background: #502300;
+    color: #fdf1da;
+
+    font-size: 28px;
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition: transform 0.2s ease !important;
+  }
+
+  /* COLOR SAME */
+  .flavour-arrow:hover:not(:disabled) {
+    background: #502300;
+    color: #fdf1da;
+    transform: translateY(-2px);
+  }
+
+  .flavour-arrow:active:not(:disabled) {
+    background: #502300;
+    color: #fdf1da;
+    transform: scale(0.95);
+  }
+
+  .flavour-arrow:disabled {
+    background: #502300;
+    color: #fdf1da;
+    opacity: 0.35;
+    cursor: not-allowed;
+  }
+
+  /* Strawberry desktop */
+  .strawberry-slide {
+    border-radius: 30px !important;
+    overflow: hidden !important;
+  }
+
+  .strawberry-slide .flavour-image-wrapper {
+    border-radius: 30px !important;
+    overflow: hidden !important;
+  }
+
+  .strawberry-slide .flavour-image {
+    border-radius: 30px !important;
+    clip-path: inset(0 round 30px) !important;
+  }
 }
 
 /* =====================================================
    LARGE DESKTOP
    1024px+
-   ORIGINAL DESKTOP DESIGN
 ===================================================== */
 
 @media (min-width: 1024px) {
