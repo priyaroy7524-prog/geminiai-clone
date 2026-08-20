@@ -17,17 +17,6 @@ export default function StrengthStatement() {
       const rect = section.getBoundingClientRect();
       const viewportHeight = window.innerHeight;
 
-      /*
-        DESCRIPTION ANIMATION
-
-        Section screen par aayega:
-        → Description hidden rahega
-
-        Jab section ko scroll karke uske
-        bottom ki taraf pahunchoge:
-        → Description bottom se upar aayega
-      */
-
       const sectionHeight = rect.height;
 
       // Section ke andar scroll progress
@@ -87,16 +76,16 @@ setProgress(value);
       className="strength-statement"
     >
       <h2 className={`${anton.className} strength-statement-title`}>
-        <span>Elevate Your Strength</span>
+        <span>DECIDE</span>
         <br />
 
-        <span>And Dominate</span>
+        <span>WITH EVIDENCE</span>
         <br />
 
-        <span>Every Training Session</span>
+        <span>BATCH REPORT</span>
         <br />
 
-        <span>Today</span>
+        <span>TODAY</span>
       </h2>
 
       <div className="strength-description-wrapper">
@@ -107,9 +96,7 @@ setProgress(value);
             opacity: progress,
           }}
         >
-          Unlock your full athletic potential with premium Creatine
-          Monohydrate, formulated to help increase strength, improve power
-          output, and support lean muscle growth.
+           Most brands ask for your trust.We give you the data. Scan the QR code on your ₹10 sachet to open the NABL-accredited certificate of analysis for your exact batch. No marketing hype,just a permanent PDF showing exactly what you are about to drink.
         </p>
       </div>
     </section>

@@ -11,14 +11,20 @@
 }
 
 .contact-hero-background {
-  object-fit: contain;
-  object-position: center 65%;
-  transform: scale(0.98);
+  position: absolute !important;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  transform: none;
+  z-index: 0;
 }
 
 .contact-hero-overlay {
   position: absolute;
   inset: 0;
+  z-index: 1;
 
   background: linear-gradient(
     to bottom,
@@ -47,7 +53,6 @@
 
 /* =========================================
    MOBILE
-   0 - 639px
 ========================================= */
 
 @media (max-width: 639px) {
@@ -56,28 +61,20 @@
     min-height: 100svh;
     padding-left: 1rem;
     padding-right: 1rem;
-
-    /* Keep navbar space */
     padding-top: 6.5rem !important;
-
     padding-bottom: 2rem;
   }
 
   .contact-hero-background {
-    width: 100%;
-    height: 100%;
     object-fit: cover;
     object-position: center center;
-    transform: scale(1);
+    transform: none;
   }
 
   .contact-hero-grid {
     width: 100%;
     margin-top: 2.5rem;
-
-    display: grid;
     grid-template-columns: 1fr;
-
     gap: 2.5rem;
   }
 
@@ -88,7 +85,6 @@
 
 /* =========================================
    SMALL MOBILE
-   0 - 400px
 ========================================= */
 
 @media (max-width: 400px) {
@@ -100,6 +96,7 @@
   }
 
   .contact-hero-background {
+    object-fit: cover;
     object-position: center center;
   }
 
@@ -115,27 +112,24 @@
 
 /* =========================================
    TABLET
-   640 - 767px
 ========================================= */
 
 @media (min-width: 640px) and (max-width: 767px) {
   .contact-hero-section {
     padding-left: 2.5rem;
     padding-right: 2.5rem;
-
     padding-top: 2rem !important;
     padding-bottom: 2rem;
   }
 
   .contact-hero-background {
-    object-fit: contain;
-    object-position: center 65%;
-    transform: scale(0.98);
+    object-fit: cover;
+    object-position: center center;
+    transform: none;
   }
 
   .contact-hero-grid {
     margin-top: 3rem;
-
     grid-template-columns: 1fr;
     gap: 3rem;
   }
@@ -147,31 +141,26 @@
 
 /* =========================================
    TABLET / SMALL DESKTOP
-   768 - 1023px
 ========================================= */
 
 @media (min-width: 768px) and (max-width: 1023px) {
   .contact-hero-section {
     padding-left: 2.5rem;
     padding-right: 2.5rem;
-
     padding-top: 3rem !important;
     padding-bottom: 2rem;
   }
 
   .contact-hero-background {
-    object-fit: contain;
-    object-position: center 65%;
-    transform: scale(0.98);
+    object-fit: cover;
+    object-position: center center;
+    transform: none;
   }
 
   .contact-hero-grid {
     margin-top: 3rem;
-
     grid-template-columns: 1fr 1fr;
-
     align-items: center;
-
     gap: 2rem;
   }
 
@@ -182,8 +171,6 @@
 
 /* =========================================
    DESKTOP
-   1024px+
-   ORIGINAL DESIGN
 ========================================= */
 
 @media (min-width: 1024px) {
@@ -195,18 +182,15 @@
   }
 
   .contact-hero-background {
-    object-fit: contain;
-    object-position: center 65%;
-    transform: scale(0.98);
+    object-fit: cover;
+    object-position: center center;
+    transform: none;
   }
 
   .contact-hero-grid {
     margin-top: 3.5rem;
-
     grid-template-columns: repeat(2, minmax(0, 1fr));
-
     align-items: center;
-
     gap: 2.5rem;
   }
 

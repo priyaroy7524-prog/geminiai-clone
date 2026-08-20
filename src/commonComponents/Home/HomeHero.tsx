@@ -2,6 +2,7 @@ import Image from 'next/image';
 import { anton, mono } from '../fonts';
 import NavigationMenu from '../NavigationMenu';
 import './HomeHero.css';
+import Link from 'next/link';
 
 export default function HomeHero() {
   return (
@@ -35,25 +36,25 @@ export default function HomeHero() {
       {/* Hero Copy */}
       <div className="home-hero-copy hero-copy-animation">
         <h1 className={`${anton.className} home-hero-title`}>
-          THE ₹10 CREATINE YOU CAN CHECK
+          CREATINE, ONE DAY A TIME.
         </h1>
 
         <div className="home-hero-highlight">
           <span className={`${anton.className} home-hero-highlight-text`}>
-            Single-serve sachets. 3g creatine
+            3G CREATINE.250MG TAURINE
           </span>
         </div>
 
         <p className={`${mono.className} home-hero-description`}>
-          A. It leads with the behaviour change daily,low-commitment that is the brand's actual innovation; <br />B. leads with price alone, which invites a price war
+          One pre-measured sachet. ₹10. No 90-day tubs.No lost scoops. Supports high-intensity capacity and lean mass. Scan the QR on the pack to read the NABL-accredited lab  report for your exact batch before you mix it.
         </p>
 
-        <a
-          href="#why"
-          className={`${anton.className} home-hero-button`}
-        >
-          KNOW MORE <span>→</span>
-        </a>
+        <Link
+  href="/about"
+  className={`${anton.className} home-hero-button`}
+>
+  KNOW MORE <span>→</span>
+</Link>
       </div>
     </section>
   );

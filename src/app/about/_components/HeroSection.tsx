@@ -70,20 +70,20 @@ function HeroSlides({ index }: { index: number }) {
 export default function HeroSection() {
   const [index, setIndex] = useState(0);
 
-  useEffect(() => {
-    const timer1 = setTimeout(() => {
-      setIndex(1);
-    }, 5000);
+useEffect(() => {
+  const timer1 = setTimeout(() => {
+    setIndex(1);
+  }, 2000);
 
-    const timer2 = setTimeout(() => {
-      setIndex(2);
-    }, 10000);
+  const timer2 = setTimeout(() => {
+    setIndex(2);
+  }, 4000);
 
-    return () => {
-      clearTimeout(timer1);
-      clearTimeout(timer2);
-    };
-  }, []);
+  return () => {
+    clearTimeout(timer1);
+    clearTimeout(timer2);
+  };
+}, []);
 
   return (
     <>

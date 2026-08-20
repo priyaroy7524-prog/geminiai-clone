@@ -28,8 +28,7 @@ export default function TakeCreatineAnywhere() {
             </div>
 
             <p className={`${mono.className} take-creatine-description`}>
-              Pocket-sized convenience for your active lifestyle. Take your
-              daily creatine anywhere, anytime.
+             A SINGLE ₹10 sachet fits in a wallet, a gym bag, or a laptop sleeve. Tear, pour into 200-500ml of water, stir, done. No plastic tub dominating the kitchen counter. No spoon hunting. No half-scoop guesswork. your daily 3g goes where you go.
             </p>
           </div>
         </div>

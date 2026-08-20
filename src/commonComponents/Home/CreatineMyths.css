@@ -20,8 +20,10 @@
   position: relative;
   z-index: 20;
   flex-shrink: 0;
-}
 
+  min-width: 0;
+  padding-left: 2rem;
+}
 .myths-common {
   display: block;
 
@@ -233,19 +235,9 @@
 ========================================= */
 
 @media (min-width: 768px) {
-  .creatine-myths-section {
-    padding-top: 5rem;
-    padding-bottom: 5rem;
-  }
-
   .creatine-myths-container {
-    grid-template-columns: 0.34fr 0.66fr;
-
-    gap: 2.5rem;
-  }
-
-  .myth-marquee {
-    animation-duration: 30s;
+    grid-template-columns: 0.38fr 0.62fr;
+    gap: 1.5rem;
   }
 }
 
@@ -255,15 +247,20 @@
 
 @media (min-width: 1024px) {
   .creatine-myths-container {
-    grid-template-columns: 0.3fr 0.7fr;
+    grid-template-columns: 0.38fr 0.62fr;
+    gap: 1.5rem;
   }
 
-  .myths-fade {
-    width: 6rem;
+  .creatine-myths-heading {
+    padding-left: 3rem;
   }
 
   .myth-card {
-    width: 330px;
+    width: 270px;
+  }
+
+  .myths-fade {
+    width: 4rem;
   }
 }
 

@@ -3,20 +3,20 @@ import "./CreatineMyths.css";
 
 const MYTHS = [
   {
-    title: "You only need supplements if you’re a bodybuilder.",
-    body: "Many supplements can support everyday health, fitness, recovery, or nutritional needs for a wide range of people, depending on individual goals.",
+    title: "CREATINE BEYOND THE GYM.",
+    body: "The ISSN notes that a daily 3g dose across the lifespan may support general health and fitness, not just elite athletic performance. Dietary creatine comes almost entirely from meat and fish.",
   },
   {
     title: "Creatine causes hair loss.",
-    body: "There is no strong scientific evidence proving that creatine directly causes hair loss.",
+    body: "The data says no. This fear traces back to a single 2009 study of 16 rugby players that measured a hormone (DHT),not actual hair loss.It has never been replicated. ",
   },
   {
-    title: "Creatine increases DHT enough to cause baldness.",
-    body: "There is no strong evidence that creatine consistently raises DHT to levels that cause hair loss.",
+    title: "Creatine damages your kidneys.",
+    body: "In healthy individuals, it does not. Creatine, Which can slightly raise your blood levels. This is a harmless by-product of storing more creatine in your muscles, not a sign of kidney damage.",
   },
   {
-    title: "All supplements are the same.",
-    body: "Ingredient quality, purity, manufacturing standards, and dosage can vary significantly between brands.",
+    title: "Creatine makes you fat and puffy.",
+    body: "IOur sachet has 12 kcal and zero added sugar. It cannot add fat. Any initial weight change on the scale is intracellular water-water drawn directly inside your muscle cells to support high-intensity performance.",
   },
 ];
 
@@ -28,10 +28,10 @@ export default function CreatineMyths() {
       <div className="creatine-myths-container">
         {/* Left heading */}
         <div className="creatine-myths-heading">
-          <span className={`${anton.className} myths-common`}>Common</span>
+          <span className={`${anton.className} myths-common`}>MYTHS</span>
 
           <span className={`${anton.className} myths-title`}>
-            Creatine Myths
+            CREATINE IS ONLY FOR BODYBUILDERS.
           </span>
         </div>
 

@@ -7,28 +7,28 @@ import './FaqSection.css';
 
 const FAQS = [
   {
-    q: 'What is creatine?',
-    a: 'Creatine is a naturally occurring compound found in your muscles that helps produce energy during high-intensity exercise. Supplementing with creatine can improve strength, power, and athletic performance.',
+    q: 'If raw creatine is cheap, why do tubs cost ₹699/?',
+    a: 'The raw creatine monohydrate in a standard 3g serving costs roughly ₹1.60. It is a cheap, abundant ingredient. The traditional tub model feels expensive because you are forced to buy 90 days of it up front. we tore the unit down to a single day. you pay ₹10 for one sachet, not V1,500 for a plastic jar.  You buy exactly what you need it.',
   },
   {
-    q: 'When should I take creatine?',
-    a: 'Creatine can be taken any time of day. Many people prefer taking it around their workout, but consistency matters more than timing — the key is taking it daily.',
+    q: 'How can a ₹10 creatine be safe and original?',
+    a: 'Cheap-per-ticket is not the same as cheap-quality. The rest of your ₹10 goes to taurine, high-barrier foil, filling, delivery, GST, a modest margin, and rigorous NABL batch-testing. we publish this entire cost breakdown on oursite. Furthermore, you dont have to take our word for it. Every sachet features a QR code on the front. scan it to read the permanent PDFcetificate of analysis (COA) from an NABL-accredited laboratory for that exact batch. Decide with evidence, not the price tag..',
   },
   {
-    q: 'How long does it take for creatine to work?',
-    a: 'Most people notice benefits within 1-2 weeks of consistent daily use, with full saturation typically occurring around the 3-4 week mark.',
+    q: 'Why signle-serve sachets instead of a tub?',
+    a: 'Because tubs fail in Indian humidity. The moment you open a jar in the monsoon, moisture gets in. The powder cakes, degrades into creatinine, and the scoop inevitably goes missing by week two. We sealed 3g of 100% micronised creatine (200 mesh) into high-barrier foil. It stays dry. It is perfectly pre-measured. No clumped powder, no spoon-hunting, and no guesswork.',
   },
   {
-    q: 'Is creatine safe?',
-    a: 'Yes. Creatine is one of the most researched supplements available and is considered safe for long-term use by healthy adults when taken as directed.',
+    q: 'When should I take it, and do I need to load??',
+    a: 'Take it whenever you will remember it, every single day. Creatine works by keeping yourintramuscular stores topped up over time, so daily consistency matters far more than timing. A loading phase (20g a day for a week) fills your stores faster, but it is completely optional.Taking one 3g sachet a day will fully saturate your muscles in roughly 28 days..',
   },
   {
-    q: 'Does creatine cause hair loss?',
-    a: 'There is no strong scientific evidence directly linking creatine supplementation to hair loss. Current research on this connection remains limited and inconclusive.',
+    q: 'I am vegetarian. Does that change how it works for me?',
+    a: 'Yes. Dietary creatine comes almost entirely from meat and fish. Controlled muscle-biopsy trials show vegetarians start with significantly lower resting muscle creatine stores (117 vs130 mmol/kg). Because you have more room to fill, vegetarians often show a stronger response to daily supplementation. Our sachets are 100% vegetarian..',
   },
   {
-    q: 'Will creatine make me gain weight?',
-    a: 'Creatine can cause a small increase in water retention within the muscles early on. This is not fat gain, and often supports strength and performance gains over time.',
+    q: 'Does creatine cause hair loss or kidney damage??',
+    a: 'The International Society of Sports Nutrition (ISSN) concludes creatine monohydrate is safeand well-tolerated in healthy people. In healthy individuals, it does not harm kidney function.The hair loss myth traces to a single 2009 study measuring DHT that has never beenreplicated; a 2021 meta-analysis and a 2025 RCT measuring hair follicles directly found nolink.',
   },
 ];
 
